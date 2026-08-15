@@ -1,0 +1,25 @@
+Student FAQ
+
+Question: What should I learn for placements?
+
+Answer: Students should learn programming, Data Structures and
+Algorithms, SQL, DBMS, Operating Systems, Computer Networks,
+Object Oriented Programming and Git. They should also build projects
+and practice coding problems.
+
+Question: Is DSA important for placements?
+
+Answer: Yes. DSA is important for many software development
+placement interviews.
+
+Question: Which programming language should I learn?
+
+Answer: Java, Python and C are useful. Students should preferably
+become strong in one programming language before learning many
+languages.
+
+Question: How can I prepare for an interview?
+
+Answer: Practice DSA, revise computer science fundamentals, prepare
+your projects, practice explaining your projects and improve
+communication skills.

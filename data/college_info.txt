@@ -1,0 +1,10 @@
+StudentAI College Information
+
+StudentAI is an AI-based student support chatbot.
+
+The chatbot helps students with academic information, courses,
+placements, college-related questions, study guidance and frequently
+asked student questions.
+
+Students can ask questions about courses, placements, academic rules,
+and general student support.

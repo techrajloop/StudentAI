@@ -1,0 +1,10 @@
+Courses Information
+
+Computer Science and Engineering covers subjects such as Programming,
+Data Structures, Database Management Systems, Operating Systems,
+Computer Networks, Web Technology, Artificial Intelligence,
+Machine Learning and Software Engineering.
+
+Students should regularly practice programming and data structures.
+Java, Python and C are useful programming languages for computer science
+students.

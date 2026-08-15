@@ -1,0 +1,12 @@
+Placement Information
+
+Students preparing for placements should focus on Data Structures and
+Algorithms, Java or another programming language, SQL, DBMS,
+Operating Systems, Computer Networks, Object Oriented Programming,
+projects, Git and interview preparation.
+
+Students should practice coding problems regularly and maintain
+projects on GitHub.
+
+A good placement preparation strategy includes technical skills,
+communication skills, aptitude preparation and mock interviews.
